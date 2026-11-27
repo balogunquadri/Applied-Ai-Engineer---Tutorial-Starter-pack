@@ -110,21 +110,6 @@ python 01_llm_basics_and_local_models/01_streaming_chatbot_and_tokens.py
 
 For interactive terminal scripts, type your question and press **Enter**, or type **`q`** and press **Enter** to quit cleanly.
 
----
-
-## Summary of Improvements Made for Beginners
-
-If you are comparing this version to the original repository, here is what was improved for teaching:
-1. **Progressive Curriculum Structure:** Reorganized flat files into 5 numbered modules (`01` → `05`) from basic chat completions up to multi-agent systems and cyclic LangGraph workflows.
-2. **Line-by-Line Teaching Comments:** Added module headers, prerequisite notes, and plain-English explanations on every import, configuration parameter, and line of logic.
-3. **Bug Fixes & Guardrail Tuning:**
-   - Fixed the `GROQ_APIT_KEY` environment variable typo in `chat_bot.py` and `rag.py` so they match `GROQ_API_KEY` in `.env`.
-   - Added a graceful `tiktoken` fallback in Lesson 01 so students without a gated Hugging Face token can still run the chatbot immediately, and increased the input token limit from `10` to `50` tokens so students can type full sentences.
-   - Made `symptoms.pdf` and `chroma/` paths relative to the RAG script (`Path(__file__).resolve().parent`) so the script works regardless of which directory a student runs `python` from.
-   - Removed leftover scratch artifacts (`tempCodeRunnerFile.py`) and added `.env.example` + `requirements.txt`.
-
----
-
 ## Troubleshooting Common Beginner Issues
 
 - **`AuthenticationError` / `401 Unauthorized`:** Double-check that your file is named `.env` (not `.env.txt`), sits in the root folder, and has no extra spaces or quotes around `GROQ_API_KEY=...`.
