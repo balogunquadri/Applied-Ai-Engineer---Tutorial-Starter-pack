@@ -1,0 +1,25 @@
+# Core OpenAI-compatible client & environment loader
+openai>=1.50.0
+python-dotenv>=1.0.1
+
+# Tokenization & Local Hugging Face Transformers
+tiktoken>=0.8.0
+transformers>=4.45.0
+torch>=2.4.0
+sentence-transformers>=3.1.0
+
+# PDF parsing & Data Validation
+pypdf>=5.0.0
+pydantic>=2.9.0
+
+# LangChain & LangGraph Ecosystem
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-chroma>=0.1.4
+langchain-groq>=0.2.0
+langchain-tavily>=0.1.0
+langgraph>=0.2.0
+langgraph-checkpoint-postgres>=2.0.0
+psycopg[binary]>=3.2.0

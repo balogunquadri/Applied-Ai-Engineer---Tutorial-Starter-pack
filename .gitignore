@@ -1,0 +1,16 @@
+# Environment variables (NEVER commit your secret API keys to Git!)
+.env
+
+# Local Chroma vector database storage (automatically rebuilt when running RAG)
+chroma/
+**/chroma/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / IDE settings
+.vscode/
+.idea/
